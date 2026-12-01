@@ -4,7 +4,7 @@ import "@fontsource-variable/unbounded";
 import "./globals.css";
 import CustomCursor from "@/components/CustomCursor";
 
-const siteUrl = "https://portofolio-asyukgo.vercel.app";
+const siteUrl = "https://portofolio-asyukgo.my.id";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -20,8 +20,18 @@ export const metadata: Metadata = {
   keywords: [
     "Ahmad Syukri Gozali",
     "Ahmad Syukri",
+    "Ahmad",
+    "Syukri",
+    "Gozali",
+    "Asyukgo",
     "Portofolio",
     "Portfolio",
+    "mahasiswa",
+    "mahasiswa Teknik Informatika",
+    "mahasiswa Informatika",
+    "mahasiswa IT",
+    "mahasiswa UBSI",
+    "mahasiswa Universitas Bina Sarana Informatika",
     "Teknik Informatika",
     "Software Developer",
     "Web Developer",
